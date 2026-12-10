@@ -1,11 +1,14 @@
 [
-  {"package": "kits",      "url": "https://github.com/jiewenTsai/kits"},
-  {"package": "kitDesign", "url": "https://github.com/jiewenTsai/kitDesign"},
-  {"package": "kitsUI",    "url": "https://github.com/jiewenTsai/kitsUI"},
-  {"package": "kitJoin",   "url": "https://github.com/jiewenTsai/kitJoin"},
-  {"package": "kitmcp",    "url": "https://github.com/jiewenTsai/kitmcp"},
-  {"package": "kitverse",  "url": "https://github.com/jiewenTsai/kitverse"},
-  {"package": "tppcm",     "url": "https://github.com/jiewenTsai/tppcm"},
-  {"package": "birt",      "url": "https://github.com/jiewenTsai/birt"},
-  {"package": "birtRcpp",  "url": "https://github.com/jiewenTsai/birtRcpp"}
+  {"package": "kits"      , "url": "https://github.com/jiewenTsai/kits"},
+  {"package": "kitDesign" , "url": "https://github.com/jiewenTsai/kitDesign"},
+  {"package": "kitsUI"    , "url": "https://github.com/jiewenTsai/kitsUI"},
+  {"package": "kitJoin"   , "url": "https://github.com/jiewenTsai/kitJoin"},
+  {"package": "kitmcp"    , "url": "https://github.com/jiewenTsai/kitmcp"},
+  {"package": "kitverse"  , "url": "https://github.com/jiewenTsai/kitverse"},
+  {"package": "tppcm"     , "url": "https://github.com/jiewenTsai/tppcm"},
+  {"package": "birt"      , "url": "https://github.com/jiewenTsai/birt"},
+  {"package": "birtRcpp"  , "url": "https://github.com/jiewenTsai/birtRcpp"},
+  {"package": "jaba.ir"   , "url": "https://github.com/jiewenTsai/jaba.ir"},
+  {"package": "lumos"     , "url": "https://github.com/jiewenTsai/lumos"},
+  {"package": "jaba.torch", "url": "https://github.com/jiewenTsai/jaba.torch"}
 ]
